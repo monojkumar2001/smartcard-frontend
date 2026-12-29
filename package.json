@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "lint": "next lint",
-    "dev": "node initiate && node server.js",
-    "start": "node initiate && next start",
-    "build": "node initiate && next build"
+    "dev": "node initiate && node initiate && node server.js",
+    "start": "node initiate && node initiate && next start",
+    "build": "node initiate && node initiate && next build"
   },
   "dependencies": {
     "@emotion/react": "^11.10.5",
